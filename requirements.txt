@@ -1,0 +1,13 @@
+# Core NLP libraries
+nltk
+spacy
+
+# Text processing utilities
+regex
+
+# General utilities (safe defaults)
+numpy
+emoji
+contractions
+torch
+tensorflow
