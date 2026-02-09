@@ -8,6 +8,9 @@ regex
 # General utilities (safe defaults)
 numpy
 emoji
+seaborn
+matplotlib
+pandas
 contractions
 torch
 tensorflow
